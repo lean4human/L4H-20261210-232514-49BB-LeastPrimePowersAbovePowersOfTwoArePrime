@@ -24,6 +24,30 @@
           "value": "这个猜想确定二的幂之后的第一个素数幂何时也是第一个素数，并指出九是唯一的例外。"
         }
       },
+      "review": {
+        "boundary_cases": "The index zero has threshold one and term two. The displayed fourth term has index three and value nine, so it lies outside the primality antecedent.",
+        "correspondence": {
+          "conclusion": "The candidate is prime whenever the least-element and exception hypotheses hold.",
+          "correspondence": "The natural-number binders give the full domain. The least-element relation gives membership and minimality. The final implication applies primality to that same least element.",
+          "definitions": "A term is the least natural number strictly above the indicated power of two that equals a prime raised to a positive integer exponent.",
+          "hypotheses": "The index is a natural number. The candidate is a least element of the specified set and its value differs from nine.",
+          "reviewer": "site-review-P-D_BmZmV7IPbV29mOOW0oK_N6Ez3AyIi6_MsHcY4jE",
+          "scope": "The target formalizes the full main-sequence conjecture in the first OEIS comment. Ratajczak’s later comment gives a separate recurrence conjecture and a conditional statement about record indices.",
+          "source_statement": "The heading and Offset define A378252 from index zero. The first Comments conjecture says that all terms except nine are prime."
+        },
+        "dependencies": "The target uses natural powers, order and primality from Mathlib. The OEIS heading, Offset, linked prime-power definition and first Comments conjecture give the source statement.",
+        "domains": "Indices and candidate values are natural numbers. Prime bases are natural primes and exponents are positive integers.",
+        "evidence": {
+          "audit_sha256": "f77a7b18233785f674c63f64964ad76a622485b2e343cbd57fdd6b1e3af87dc0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "871ab365f6a6bd2e8136df6a1408456e369c746ea27df55b8010416ca6df02a7"
+        },
+        "nonvacuity": "The next power of two belongs to the candidate set for every index, so well-ordering of the natural numbers gives a unique least candidate at each index.",
+        "preparer": "site-publication-39ef5688092bc98ec30cab4c72a5ff1cb2e6a981",
+        "reviewer": "site-review-P-D_BmZmV7IPbV29mOOW0oK_N6Ez3AyIi6_MsHcY4jE",
+        "source_sha256": "c56ddec595c36560218135f39b19cb797013bb1b8143392c80c4f3b6103c6b61",
+        "target_digest": "b52c1d3612a982e6066b83e39934f4f8e68c0eb7455fd7d008f1111ac06b4142"
+      },
       "source": {
         "authors": [
           "Gus Wiseman"
@@ -34,7 +58,7 @@
         "revision": "39ef5688092bc98ec30cab4c72a5ff1cb2e6a981",
         "sha256": "c56ddec595c36560218135f39b19cb797013bb1b8143392c80c4f3b6103c6b61"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b52c1d3612a982e6066b83e39934f4f8e68c0eb7455fd7d008f1111ac06b4142"
     }
   }
