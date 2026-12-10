@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-232514-49BB-LeastPrimePowersAbovePowersOfTwoArePrime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each integer $n\\ge 0$, let $a(n)$ be the least prime power strictly greater than $2^n$. The conjecture states that for every $n\\ge 0$, if $a(n)\\ne 9$, then $a(n)$ is prime. The exceptional value occurs at $a(3)=9$.",
+          "title": "Primality of the least prime power above each power of two",
+          "value": "The conjecture identifies when the first prime power above a power of two is also the first prime above that threshold. It singles out nine as the only exception."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 0$，令 $a(n)$ 为严格大于 $2^n$ 的最小素数幂。猜想断言，对每个 $n\\ge 0$，若 $a(n)\\ne 9$，则 $a(n)$ 是素数。例外值出现在 $a(3)=9$。",
+          "title": "二的幂之上的最小素数幂的素性猜想",
+          "value": "这个猜想确定二的幂之后的第一个素数幂何时也是第一个素数，并指出九是唯一的例外。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Gus Wiseman"
+        ],
+        "locator": "OEIS A378252, the first conjecture in Comments. The entry heading defines the sequence, and the Offset field gives its starting index.",
+        "path": "README.md",
+        "prior_credit": "The Author field credits Gus Wiseman for the entry. Lechoslaw Ratajczak refers to the statement as the Wiseman conjecture in his October 13, 2025 comment.",
+        "revision": "39ef5688092bc98ec30cab4c72a5ff1cb2e6a981",
+        "sha256": "c56ddec595c36560218135f39b19cb797013bb1b8143392c80c4f3b6103c6b61"
+      },
+      "state": "preparing",
+      "target_digest": "b52c1d3612a982e6066b83e39934f4f8e68c0eb7455fd7d008f1111ac06b4142"
+    }
+  }
 }
