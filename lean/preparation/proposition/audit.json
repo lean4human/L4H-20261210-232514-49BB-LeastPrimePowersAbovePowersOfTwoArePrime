@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At index zero the threshold is one. Two qualifies and is the least possible member.",
+      "clause": "least-prime-power",
+      "conclusion": "This clause identifies the candidate as the value of A378252 at that index for use in the primality implication.",
+      "definitions": "The least-element predicate requires the candidate to belong to the displayed set and to be at most every member of it.",
+      "dependencies": "The heading defines the minimum, the Offset starts the sequence at zero, and Mathlib supplies the order predicate.",
+      "hypotheses": "The set admits exactly the prime powers strictly above the power of two at the given index.",
+      "nonvacuity": "The power of two with exponent one larger than the index is always a member. A nonempty subset of natural numbers has a unique least element.",
+      "quantifiers": "The universal pair of natural-number binders ranges over every index and every possible least candidate.",
+      "scope_and_credit": "This is the definition of the main sequence in the OEIS entry credited to Gus Wiseman.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent one admits every natural prime. Requiring a positive exponent excludes the zeroth power.",
+      "clause": "prime-power-definition",
+      "conclusion": "The existential clause characterizes precisely the prime powers used in the least-element set.",
+      "definitions": "Membership requires a prime base, an exponent at least one, and equality of the candidate with the resulting power.",
+      "dependencies": "The A378252 comment links A246655 and its definition by a prime base and positive exponent. Mathlib supplies exponentiation and primality.",
+      "hypotheses": "The base satisfies natural-number primality and the exponent satisfies the positive lower bound in the linked OEIS definition.",
+      "nonvacuity": "Two is prime and its powers with positive exponent supply qualifying terms above every threshold.",
+      "quantifiers": "For each candidate member there must exist a natural-number base and a natural-number exponent.",
+      "scope_and_credit": "The linked sequence supplies the definition adopted by Wiseman’s entry, including primes as prime powers.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The term at index three is nine, so the implication excludes it. The initial terms at indices zero, one and two are two, three and five.",
+      "clause": "primality-with-exception",
+      "conclusion": "Whenever the selected term has value different from nine, that term is prime.",
+      "definitions": "The candidate is the unique least prime power over the threshold, and its primality is the usual natural-number predicate.",
+      "dependencies": "The first comment gives the implication, and the displayed terms with the zero Offset locate the known exception at index three.",
+      "hypotheses": "The condition excludes the numeric value nine and keeps the selected least-element hypothesis at each index.",
+      "nonvacuity": "The least candidate exists at every index and the primality implication applies, for example, to the term two at index zero.",
+      "quantifiers": "The primality implication applies at every natural-number index, with the same least candidate throughout.",
+      "scope_and_credit": "The first conjecture concerns Wiseman’s main sequence. Ratajczak explicitly names it when stating the separately conditional record-index claim.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "871ab365f6a6bd2e8136df6a1408456e369c746ea27df55b8010416ca6df02a7",
+  "repository": "lean4human/L4H-20261210-232514-49BB-LeastPrimePowersAbovePowersOfTwoArePrime",
+  "reviewer_operation": "site-review-P-D_BmZmV7IPbV29mOOW0oK_N6Ez3AyIi6_MsHcY4jE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the complete first conjecture in the fixed OEIS entry with the frozen statement and assumptions. The heading supplies the strict threshold, the Offset supplies the initial index, and the preceding comment links the positive-exponent prime-power definition. The Lean target preserves membership and minimality for the candidate and concludes primality when its value differs from nine. The listed initial terms locate nine at index three. The numerical verification through index one thousand is evidence accompanying the conjecture. The later recurrence and record-index claims concern separately stated questions.",
+  "source_digest": "c56ddec595c36560218135f39b19cb797013bb1b8143392c80c4f3b6103c6b61",
+  "target_id": "proposition"
+}
